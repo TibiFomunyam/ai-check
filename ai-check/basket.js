@@ -8,12 +8,17 @@
 
 function basketTotal(items) {
   let total = 0;
+  // Means: Go through each product in the basket, one at a time.
   for (const item of items) {
+     // Means: Multiply the product price by its quantity and add it to the total.
     total = total + item.price * item.quantity;
   }
+    // Means: Apply the discount when the basket reaches 50,000 FCFA or more.
  if (total >= 50000) {
+   // Means: Subtract 10% of the basket total.
     total = total - total * 0.1;
   }
+   // Means: Round the final amount to the nearest whole.
   return Math.round(total);
 }
 
